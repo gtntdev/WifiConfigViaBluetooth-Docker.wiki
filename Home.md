@@ -1,7 +1,7 @@
 **Docker Config Wifi over Bluetooth**
 
 1. clone repo:<br>
-*http://gitlab.devgtnt.de/root/wificonfigviabluetooth-docker.git*
+*https://github.com/gtntdev/-WifiConfigViaBluetooth-Docker*
 
 2. install docker and docker-compose:<br>
 *https://dev.to/rohansawant/installing-docker-and-docker-compose-on-the-raspberry-pi-in-5-simple-steps-3mgl*
