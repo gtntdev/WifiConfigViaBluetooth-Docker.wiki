@@ -41,6 +41,6 @@ This may take some time.
 
 8. start the container: `docker-compose up -d`
 
-9. Optinal: when more deives are included, find Bluetooth Mac Address: `hcitool dev`<br>
+9. Optinal: when more devices are included, find Bluetooth Mac Address: `hcitool dev`<br>
 #tmp:<br>
 #maybe entry in /etc/network/interfaces needed??
