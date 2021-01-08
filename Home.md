@@ -36,8 +36,9 @@ If there is still a bluetooth process running it's necessary to mask the serivce
 
 6. eventually mod the paths in `docker-compose.yml` file (`pwd` command is your friend;)).
 
-7. build the image: `docker build -t gtntdev/debian-wifioverbt:1.0 .`.<br>
-This may take some time.
+7. Edit the country wifi code in this [file](https://github.com/gtntdev/-WifiConfigViaBluetooth-Docker/blob/main/WifiConfigViaBluetooth/python_server/dev.py) at line 42 to your needs.<br>
+build the image: `docker build -t gtntdev/debian-wifioverbt:1.0 .`.<br>
+This may take some time...
 
 8. start the container: `docker-compose up -d`
 
