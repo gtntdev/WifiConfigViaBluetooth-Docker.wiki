@@ -34,7 +34,7 @@ If it is enable it:
 5. reboot and **double check** there are no more conflicting services running!<br>
 If there is still a bluetooth process running it's necessary to mask the serivce `sudo systemctl mask bluetooth.service`
 
-6. eventually mod the paths in `docker-compose.yml` file (`pwd` command is your friend;)).
+6. Edit the broadcast name of your bluetooth device [here](https://github.com/gtntdev/WifiConfigViaBluetooth-Docker/blob/main/WifiConfigViaBluetooth/bluetooth_agent/blue_auto_connect.sh) at line 6 to your needs (Default is: \\\'WifioverBT\\\' = WifioverBT).<br>
 
 7. Edit the country wifi code in this [file](https://github.com/gtntdev/-WifiConfigViaBluetooth-Docker/blob/main/WifiConfigViaBluetooth/python_server/dev.py) at line 42 to your needs.<br>
 build the image: `docker build -t gtntdev/debian-wifioverbt:1.0 .`.<br>
@@ -43,5 +43,3 @@ This may take some time...
 8. start the container: `docker-compose up -d`
 
 9. Optinal: when more devices are included, find Bluetooth Mac Address: `hcitool dev`<br>
-#tmp:<br>
-#maybe entry in /etc/network/interfaces needed??
